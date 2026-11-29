@@ -232,6 +232,6 @@ git checkout sprint-03
 | [0004](docs/adr/0004-como-extrair-o-extrato.md) | Como extrair o Extrato: Strangler Fig, gateway e contrato | aceita (Sprint 2) |
 | [0005](docs/adr/0005-mensageria.md) | Como os serviços conversam por eventos (mensageria) | **para você escrever** (Sprint 3) |
 
-A cada sprint, um ADR vem como modelo, com perguntas-guia. Escreva a sua proposta, faça o commit no seu fork e depois compare com a versão aprovada pela Helena, na ODA. A versão aprovada entra no repositório na tag da sprint seguinte.
+A cada sprint, um ADR vem como modelo, com perguntas-guia. Escreva a sua proposta, faça o commit no seu fork e depois compare com a versão aprovada pela Helena, no ODA. A versão aprovada entra no repositório na tag da sprint seguinte.
 
 Ou baixe o ZIP da tag em **Releases/Tags** no GitHub.
