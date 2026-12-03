@@ -133,7 +133,7 @@ docker compose up -d --build
 | Caixa de e-mails das notificações (Mailpit) | http://localhost:8025 |
 | PostgreSQL | `localhost:5432` (usuário `paguai`). Um database por serviço: `docker compose exec postgres psql -U paguai -d paguai -c "\l"`. Schemas dos módulos do monólito: `docker compose exec postgres psql -U paguai -d paguai -c "\dn"` |
 
-Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão REST Client).
+Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão httpYac do VS Code).
 
 ### Problemas comuns
 
