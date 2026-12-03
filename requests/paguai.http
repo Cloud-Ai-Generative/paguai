@@ -1,7 +1,7 @@
 ### PagUai: requisições prontas para o laboratório da Sprint 3 (mensageria)
 ### Tudo passa pelo gateway (8080). Veja o cabeçalho X-PagUai-Servico de cada resposta: quem atendeu?
 ### Depois de cada PIX, veja os e-mails no Mailpit (http://localhost:8025) e as filas no RabbitMQ (http://localhost:15672).
-### Use com a extensão REST Client do VS Code (clique em "Send Request" acima de cada bloco).
+### Use com a extensão httpYac do VS Code (clique em "send" acima de cada bloco).
 
 @api = http://localhost:8080
 

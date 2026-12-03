@@ -39,7 +39,7 @@
     "vscode": {
       "extensions": [
         "ms-dotnettools.csdevkit",
-        "humao.rest-client",
+        "anweber.vscode-httpyac",
         "ms-azuretools.vscode-containers"
       ]
     }
