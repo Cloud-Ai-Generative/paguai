@@ -1,5 +1,5 @@
 ### PagUai: requisições prontas para o laboratório da Sprint 0
-### Use com a extensão REST Client do VS Code (clique em "Send Request" acima de cada bloco).
+### Use com a extensão httpYac do VS Code (clique em "send" acima de cada bloco).
 
 @api = http://localhost:8080
 

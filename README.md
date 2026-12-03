@@ -48,7 +48,7 @@ docker compose up -d --build
 | Caixa de e-mails das notificações (Mailpit) | http://localhost:8025 |
 | PostgreSQL | `localhost:5432` (banco, usuário: `paguai`) |
 
-Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão REST Client).
+Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão httpYac do VS Code).
 
 ### Problemas comuns
 
