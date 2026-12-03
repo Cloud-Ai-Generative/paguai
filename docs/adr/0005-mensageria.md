@@ -1,6 +1,6 @@
 # ADR 0005: Como os serviços conversam por eventos (mensageria)
 
-> **Modelo para você preencher (Sprint 3).** Responda às perguntas-guia, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, na ODA (aba Sprint 3).
+> **Modelo para você preencher (Sprint 3).** Responda às perguntas-guia, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, no ODA (aba Sprint 3).
 
 - **Status:** proposta
 - **Proposto por:** _(seu nome)_, arquiteto(a)
