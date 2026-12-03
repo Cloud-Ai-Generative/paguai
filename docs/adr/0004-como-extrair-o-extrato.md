@@ -1,6 +1,6 @@
 # ADR 0004: Como extrair o Extrato (Strangler Fig, gateway e contrato)
 
-> **Modelo para você preencher (Sprint 2).** Use a ata da **Sala de Contrato** (ODA, aba Sprint 2) como ponto de partida: ela já traz as decisões do contrato. Responda às perguntas-guia, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, na ODA.
+> **Modelo para você preencher (Sprint 2).** Use a ata da **Sala de Contrato** (ODA, aba Sprint 2) como ponto de partida: ela já traz as decisões do contrato. Responda às perguntas-guia, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, no ODA.
 
 - **Status:** proposta
 - **Proposto por:** _(seu nome)_, arquiteto(a)

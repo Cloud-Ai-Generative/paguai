@@ -28,7 +28,7 @@ Um **gateway** (YARP) passa a ser a porta de entrada. O endereço continua o mes
 ```
 
 - **Strangler Fig:** no `docker-compose.yml`, `Strangler__Extrato` diz para onde vai a rota do extrato: `"servico"` (padrão) ou `"monolito"`, o Extrato antigo, que ainda está no monólito. É o "voltar atrás" sem mudar código. O Extrato antigo será apagado na Sprint 3.
-- **API First:** o contrato do serviço, [`contratos/extrato.openapi.yaml`](contratos/extrato.openapi.yaml), foi escrito **antes** do código, na Sala de Contrato da ODA. O teste `ContratoTests` falha se o serviço divergir dele, e o CI faz o lint do contrato com Spectral. O monólito continua **code-first** (o contrato dele é gerado do código), para você comparar.
+- **API First:** o contrato do serviço, [`contratos/extrato.openapi.yaml`](contratos/extrato.openapi.yaml), foi escrito **antes** do código, na Sala de Contrato do ODA. O teste `ContratoTests` falha se o serviço divergir dele, e o CI faz o lint do contrato com Spectral. O monólito continua **code-first** (o contrato dele é gerado do código), para você comparar.
 - **Mock:** `docker compose --profile mock up -d mock` sobe o Prism em `http://localhost:4010`, respondendo o que o contrato descreve, sem código nenhum.
 - **Cada resposta diz quem atendeu:** cabeçalho `X-PagUai-Servico: extrato` ou `monolito`.
 - **Dor proposital (Sprint 9):** o Extrato chama o monólito **sem timeout configurado**. Se o monólito ficar lento, o Extrato fica lento junto.
@@ -106,7 +106,7 @@ docker compose up -d --build
 | Caixa de e-mails das notificações (Mailpit) | http://localhost:8025 |
 | PostgreSQL | `localhost:5432` (banco, usuário: `paguai`). Schemas dos módulos: `docker compose exec postgres psql -U paguai -d paguai -c "\dn"` |
 
-Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão REST Client).
+Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão httpYac do VS Code).
 
 ### Problemas comuns
 
@@ -182,6 +182,6 @@ git checkout sprint-02
 | [0003](docs/adr/0003-primeiro-a-sair.md) | O Extrato é o primeiro módulo a sair do monólito | aceita (Sprint 1) |
 | [0004](docs/adr/0004-como-extrair-o-extrato.md) | Como extrair o Extrato: Strangler Fig, gateway e contrato | **para você escrever** (Sprint 2) |
 
-A cada sprint, um ADR vem como modelo, com perguntas-guia. Escreva a sua proposta, faça o commit no seu fork e depois compare com a versão aprovada pela Helena, na ODA. A versão aprovada entra no repositório na tag da sprint seguinte.
+A cada sprint, um ADR vem como modelo, com perguntas-guia. Escreva a sua proposta, faça o commit no seu fork e depois compare com a versão aprovada pela Helena, no ODA. A versão aprovada entra no repositório na tag da sprint seguinte.
 
 Ou baixe o ZIP da tag em **Releases/Tags** no GitHub.
