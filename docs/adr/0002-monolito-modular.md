@@ -1,6 +1,6 @@
 # ADR 0002: Organizar o monólito em módulos com fronteiras verificadas
 
-> **Modelo para você preencher (Sprint 1).** Responda às perguntas-guia de cada seção com as suas palavras, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, na ODA (aba Sprint 1). Não existe uma única resposta certa: o que se avalia num ADR é se a decisão está **bem justificada** para o contexto.
+> **Modelo para você preencher (Sprint 1).** Responda às perguntas-guia de cada seção com as suas palavras, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, no ODA (aba Sprint 1). Não existe uma única resposta certa: o que se avalia num ADR é se a decisão está **bem justificada** para o contexto.
 
 - **Status:** proposta
 - **Proposto por:** _(seu nome)_, arquiteto(a)

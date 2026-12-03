@@ -79,7 +79,7 @@ docker compose up -d --build
 | Caixa de e-mails das notificações (Mailpit) | http://localhost:8025 |
 | PostgreSQL | `localhost:5432` (banco, usuário: `paguai`). Schemas dos módulos: `docker compose exec postgres psql -U paguai -d paguai -c "\dn"` |
 
-Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão REST Client).
+Requisições prontas: [`requests/paguai.http`](requests/paguai.http) (extensão httpYac do VS Code).
 
 ### Problemas comuns
 
@@ -143,6 +143,6 @@ git checkout sprint-01
 | [0002](docs/adr/0002-monolito-modular.md) | Organizar o monólito em módulos com fronteiras verificadas | **para você escrever** (Sprint 1) |
 | [0003](docs/adr/0003-primeiro-a-sair.md) | Qual módulo sai primeiro do monólito | **para você escrever** (Sprint 1) |
 
-Os ADRs 0002 e 0003 vêm como modelo, com perguntas-guia. Escreva a sua proposta, faça o commit no seu fork e depois compare com a versão aprovada pela Helena, na ODA. As versões aprovadas entram no repositório na tag `sprint-02`.
+Os ADRs 0002 e 0003 vêm como modelo, com perguntas-guia. Escreva a sua proposta, faça o commit no seu fork e depois compare com a versão aprovada pela Helena, no ODA. As versões aprovadas entram no repositório na tag `sprint-02`.
 
 Ou baixe o ZIP da tag em **Releases/Tags** no GitHub.

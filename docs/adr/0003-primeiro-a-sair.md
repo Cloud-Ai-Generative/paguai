@@ -1,6 +1,6 @@
 # ADR 0003: Qual módulo sai primeiro do monólito
 
-> **Modelo para você preencher (Sprint 1).** Use os critérios da aba Sprint 1 da ODA. Responda às perguntas-guia, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, na ODA.
+> **Modelo para você preencher (Sprint 1).** Use os critérios da aba Sprint 1 do ODA. Responda às perguntas-guia, apague as perguntas e faça o commit no seu fork. Depois compare com a versão aprovada pela Helena, no ODA.
 
 - **Status:** proposta
 - **Proposto por:** _(seu nome)_, arquiteto(a)

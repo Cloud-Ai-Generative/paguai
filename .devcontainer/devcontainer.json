@@ -12,7 +12,7 @@
   },
   "customizations": {
     "vscode": {
-      "extensions": ["ms-dotnettools.csdevkit", "humao.rest-client", "ms-azuretools.vscode-docker"]
+      "extensions": ["ms-dotnettools.csdevkit", "anweber.vscode-httpyac", "ms-azuretools.vscode-containers"]
     }
   },
   "postCreateCommand": "dotnet restore"
