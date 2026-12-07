@@ -24,8 +24,8 @@ $dn = $null
 if ($temDotnet) { $dn = (& dotnet --version 2>$null | Select-Object -First 1) }
 $sdkOk = $false
 if ($dn -match '^(\d+)\.(\d+)\.(\d+)') {
-    $M = [int]$Matches[1]; $m = [int]$Matches[2]; $p = [int]$Matches[3]
-    $sdkOk = ($M -gt 10) -or ($M -eq 10 -and ($m -gt 0 -or $p -ge 400))
+    $vMaior = [int]$Matches[1]; $vMenor = [int]$Matches[2]; $vPatch = [int]$Matches[3]
+    $sdkOk = ($vMaior -gt 10) -or ($vMaior -eq 10 -and ($vMenor -gt 0 -or $vPatch -ge 400))
 }
 if ($sdkOk) {
     Write-Host ("  [OK]    {0,-16} {1}" -f "dotnet", $dn)
