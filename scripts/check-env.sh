@@ -23,17 +23,17 @@ if command -v docker >/dev/null 2>&1; then
     echo "  [FALTA] O Docker está instalado mas não está em execução (abra o Docker Desktop ou rode: sudo systemctl start docker)"; ok=1
   fi
 fi
-# .NET: só conta o SDK 10.0.400 ou mais novo (o global.json pede essa versão); só o runtime não basta
+# .NET: obrigatório; só conta o SDK 10.0.400 ou mais novo (o global.json pede essa versão e o C# Dev Kit exige o SDK); só o runtime não basta
 sdk_ok() { echo "$1" | awk -F'[.-]' '{ if ($1+0>10 || ($1+0==10 && ($2+0>0 || $3+0>=400))) exit 0; exit 1 }'; }
 if command -v dotnet >/dev/null 2>&1; then
   dn=$(dotnet --version 2>/dev/null | head -n 1)
   if [ -n "$dn" ] && sdk_ok "$dn"; then
     printf '  [OK]    %-16s %s\n' "dotnet" "$dn"
   else
-    echo "  [OPCIONAL] dotnet: encontrado, mas sem o SDK 10.0.400 ou mais novo; só é necessário para rodar fora do Docker (Ambiente, passo 6)"
+    echo "  [FALTA] dotnet: encontrado, mas sem o SDK 10.0.400 ou mais novo; instale o .NET 10 SDK (Ambiente, passo 6)"; ok=1
   fi
 else
-  echo "  [OPCIONAL] dotnet: só é necessário para rodar fora do Docker (Ambiente, passo 6)"
+  echo "  [FALTA] dotnet: instale o .NET 10 SDK, versão 10.0.400 ou mais nova (Ambiente, passo 6)"; ok=1
 fi
 mem=""
 if [ -r /proc/meminfo ]; then
