@@ -13,8 +13,8 @@ Write-Host "PagUai: verificação do ambiente"
 Testar "git" "--version" "instale em https://git-scm.com"
 Testar "docker" "--version" "instale o Docker Desktop"
 if (Get-Command docker -ErrorAction SilentlyContinue) {
-    docker compose version *> $null
-    if ($LASTEXITCODE -eq 0) { Write-Host "  [OK]    docker compose" } else { Write-Host "  [FALTA] docker compose: atualize o Docker Desktop" -ForegroundColor Yellow; $falhou = $true }
+    $dc = (& docker compose version 2>$null | Select-Object -First 1)
+    if ($LASTEXITCODE -eq 0) { Write-Host ("  [OK]    {0,-16} {1}" -f "docker compose", $dc) } else { Write-Host "  [FALTA] docker compose: atualize o Docker Desktop" -ForegroundColor Yellow; $falhou = $true }
     docker info *> $null
     if ($LASTEXITCODE -eq 0) { Write-Host "  [OK]    Docker está em execução" } else { Write-Host "  [FALTA] O Docker está instalado mas não está em execução: abra o Docker Desktop" -ForegroundColor Yellow; $falhou = $true }
 }
