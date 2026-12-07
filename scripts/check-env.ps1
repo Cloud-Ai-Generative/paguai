@@ -20,7 +20,7 @@ if (Get-Command docker -ErrorAction SilentlyContinue) {
     docker info *> $null
     if ($LASTEXITCODE -eq 0) { Write-Host "  [OK]    Docker está em execução" } else { Write-Host "  [FALTA] O Docker está instalado mas não está em execução: abra o Docker Desktop" -ForegroundColor Yellow; $falhou = $true }
 }
-# .NET: só conta o SDK 10.0.400 ou mais novo (o global.json pede essa versão); só o runtime não basta
+# .NET: obrigatório; só conta o SDK 10.0.400 ou mais novo (o global.json pede essa versão e o C# Dev Kit exige o SDK); só o runtime não basta
 $temDotnet = [bool](Get-Command dotnet -ErrorAction SilentlyContinue)
 $dn = $null
 if ($temDotnet) { $dn = (& dotnet --version 2>$null | Select-Object -First 1) }
@@ -32,9 +32,9 @@ if ($dn -match '^(\d+)\.(\d+)\.(\d+)') {
 if ($sdkOk) {
     Write-Host ("  [OK]    {0,-16} {1}" -f "dotnet", $dn)
 } elseif ($temDotnet) {
-    Write-Host "  [OPCIONAL] dotnet: encontrado, mas sem o SDK 10.0.400 ou mais novo; só é necessário para rodar fora do Docker (Ambiente, passo 6)"
+    Write-Host "  [FALTA] dotnet: encontrado, mas sem o SDK 10.0.400 ou mais novo; instale o .NET 10 SDK (Ambiente, passo 6)" -ForegroundColor Yellow; $falhou = $true
 } else {
-    Write-Host "  [OPCIONAL] dotnet: só é necessário para rodar fora do Docker (Ambiente, passo 6)"
+    Write-Host "  [FALTA] dotnet: instale o .NET 10 SDK, versão 10.0.400 ou mais nova (Ambiente, passo 6)" -ForegroundColor Yellow; $falhou = $true
 }
 $mem = [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB)
 if ($mem -lt 8) { Write-Host "  [ATENÇÃO] $mem GB de RAM: considere usar o GitHub Codespaces" } else { Write-Host "  [OK]    $mem GB de RAM" }

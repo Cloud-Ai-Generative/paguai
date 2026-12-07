@@ -25,7 +25,7 @@ A PagUai é uma fintech mineira fundada em 2019 em Belo Horizonte ("Pagamento se
 ### Pré-requisitos
 
 - Git e Docker (com Docker Compose)
-- Opcional: .NET 10 SDK e VS Code com C# Dev Kit
+- .NET 10 SDK (versão 10.0.400 ou mais nova) e VS Code com C# Dev Kit
 - Pouca memória (menos de 8 GB)? Use o **GitHub Codespaces**: botão `Code` → `Codespaces` → `Create codespace on main`.
 
 Verifique sua máquina:
